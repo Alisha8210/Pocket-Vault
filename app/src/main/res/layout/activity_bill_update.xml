@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BillUpdateActivity">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_horizontal"
+            android:padding="20dp"
+            android:background="@drawable/lavender_border">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/update_bill"
+                android:textSize="30sp"
+                android:textAlignment="center"
+                android:textColor="@color/purple_700" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:src="@drawable/uploadimg"
+                android:id="@+id/updateReceiptImage"
+                android:layout_marginTop="10dp"
+                android:scaleType="fitXY" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/updateBillName"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="@string/enter_bill_name"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/purple_700" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/updateBillAmount"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="@string/enter_bill_amount"
+                android:gravity="start|center_vertical"
+                android:inputType="numberDecimal"
+                android:textColor="@color/purple_700" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:layout_marginTop="20dp">
+
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:id="@+id/updateBillDate"
+                    android:background="@drawable/lavender_border"
+                    android:padding="16dp"
+                    android:hint="@string/select_date"
+                    android:gravity="start|center_vertical"
+                    android:focusable="false"
+                    android:clickable="false"
+                    android:textColor="@color/purple_700" />
+
+                <ImageButton
+                    android:id="@+id/datePickerUpdateButton"
+                    android:layout_width="60dp"
+                    android:layout_height="match_parent"
+                    android:background="?attr/selectableItemBackground"
+                    android:contentDescription="@string/select_date"
+                    android:src="@drawable/ic_edit_calendar"
+                    android:scaleType="fitXY"
+                    android:padding="8dp" />
+            </LinearLayout>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:id="@+id/updateBillDesc"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="@string/enter_description"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/purple_700" />
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/update"
+                android:id="@+id/updateBillButton"
+                android:textSize="20sp"
+                android:layout_marginTop="20dp"
+                app:cornerRadius="20dp"
+                android:backgroundTint="@color/purple_700"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</ScrollView>

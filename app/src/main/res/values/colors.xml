@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#c70000</color>
+    <color name="brown">#AB5225</color>
+    <color name="green">#00ff00</color>
+    <color name="blue">#2196F3</color>
+    <color name="yellow">#FFEB3B</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="transparent">#00000000</color>
+    <color name="purple_700">#8692f7</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="darkpurple_700">#3C4EC2</color>
+    <color name="secondary_color">#7b9bb6</color>
+    <color name="primary_color">#517593</color>
+
+
+
+    <!-- App theme colors -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="DarkerBlue">#030e26</color>
+    <color name="DarkBlue">#032260</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <!-- Background and text colors -->
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorTextPrimary">#000000</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorDivider">#BDBDBD</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392721349333",
+    "project_id": "sidd-773cb",
+    "storage_bucket": "sidd-773cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392721349333:android:08c7d8f09c108d1a02805c",
+        "android_client_info": {
+          "package_name": "com.alisha.pocketvault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH6vOD_ZSZJF68mkKgYX4qHiJGhX6iRps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

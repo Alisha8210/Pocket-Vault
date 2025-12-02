@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutFragment">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/white">
+
+        <TextView
+            android:id="@+id/about_us_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/about_us"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/aboutimage"/>
+
+
+        <TextView
+        android:id="@+id/about_app_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/pocketvault_is_a_secure_all_in_one_solution_for_managing_important_documents_photos_bills_and_financial_details_store_and_organize_your_receipts_photos_with_descriptions_bills_with_amounts_and_dates_and_track_your_income_and_expenses_easily"
+        android:textSize="16sp"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="16dp"
+        android:textColor="@android:color/black"/>
+
+    <!-- Purpose Section -->
+    <TextView
+        android:id="@+id/about_purpose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/our_mission_is_to_simplify_the_way_you_organize_and_manage_your_personal_and_financial_data_in_one_place"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:textStyle="italic"
+        android:textColor="@android:color/holo_blue_dark"/>
+
+    <!-- Developer Information -->
+    <TextView
+        android:id="@+id/developer_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/developed_by_alisha_khan_nversion_1_0_nemail_alishakhan8210_example_com"
+        android:textSize="20sp"
+        android:layout_marginTop="40dp"
+        android:textColor="@android:color/black"
+        android:layout_gravity="center"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

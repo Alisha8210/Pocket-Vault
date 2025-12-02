@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">Pocket Vault</string>
+    <string name="Sign_Up">Sign Up</string>
+    <string name="Login">Login</string>
+    <string name="Name">Name</string>
+    <string name="Username">Username</string>
+    <string name="Email">Email</string>
+    <string name="Password">Password</string>
+    <string name="logo">Logo</string>
+    <string name="AppName">Pocket Vault</string>
+    <string name="AllinOne">Your all in one Pocket Application</string>
+    <string name="NotYet">Not yet registered? Sign Up</string>
+    <string name="Already">Already a user? Login</string>
+    <string name="Welcome">Welcome to my app</string>
+
+    <string name="OTP">OTP Verification</string>
+    <string name="one_time_password">We will send a verification link to this email address to confirm your account</string>
+    <string name="enter_mobile_number">Enter Mobile Number</string>
+    <string name="_91">+91</string>
+    <string name="zero">0</string>
+    <string name="_1234567890">-1234567890</string>
+    <string name="Get_OTP">GET OTP</string>
+    <string name="otp_verification">OTP Verification</string>
+    <string name="enter_the_otp_sent_to">Enter the OTP sent to</string>
+    <string name="didn_t_receive_the_otp">Didn\'t receive the OTP</string>
+    <string name="resend_otp">RESEND OTP</string>
+    <string name="verify">Verify</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="remember_me">Remember me</string>
+    <string name="account">Account</string>
+    <string name="photos">Photos</string>
+    <string name="documents">Documents</string>
+    <string name="enter_email_address">Enter email address</string>
+    <string name="example_example_com">example@example.com</string>
+    <string name="example_gmail_com">example@gmail.com</string>
+    <string name="email_verification">Email Verification</string>
+    <string name="verify_email">VERIFY</string>
+    <string name="pocket_vault">Pocket Vault</string>
+    <string name="total_amount">Total amount: $</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string name="bills">Bills</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="home">Home</string>
+    <string name="settings">Settings</string>
+    <string name="share">Share</string>
+    <string name="about_us">About Us</string>
+    <string name="logout">Logout</string>
+    <string name="username">username</string>
+    <string name="useremail_gmail_com">useremail@gmail.com</string>
+    <string name="settings_fragment">Settings Fragment</string>
+    <string name="share_fragment">Share Fragment</string>
+    <string name="about_us_fragment">About Us Fragment</string>
+
+    <string name="open_nav">Open Navigation Drawer</string>
+    <string name="close_nav">Close Navigation Drawer</string>
+    <string name="saving">Saving...</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+
+    <string name="my_images">My Images</string>
+    <string name="uplaod_data">Uplaod Data</string>
+    <string name="enter_topic_name">Enter Topic Name</string>
+    <string name="enter_description">Enter Description</string>
+    <string name="save">Save</string>
+    <string name="title">Title</string>
+    <string name="priority">priority</string>
+    <string name="desc">desc</string>
+    <string name="description">Description</string>
+    <string name="loading">Loading...</string>
+    <string name="search">Search...</string>
+    <string name="update_data">Update Data</string>
+    <string name="update">Update</string>
+    <string name="add_item">add_item</string>
+    <string name="camera_button">camera button</string>
+    <string name="no_pdf_file_selected_yet">No PDF File Selected yet !</string>
+    <string name="show_all">Show All</string>
+    <string name="upload_pdf">Upload PDF</string>
+    <string name="add_pdf">add pdf</string>
+    <string name="pdf_image">pdf_image</string>
+    <string name="pdf_download">pdf download</string>
+    <string name="pdf_name">PDF Name</string>
+    <string name="graph">Graph</string>
+    <string name="add_income">Add Income</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="amount">Amount</string>
+    <string name="number">number</string>
+    <string name="note">Note</string>
+    <string name="category">Category</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="entercategory">EnterCategory</string>
+    <string name="date">date</string>
+    <string name="_100">100</string>
+    <string name="inr">INR</string>
+    <string name="_inr">INR</string>
+    <string name="inR">" INR"</string>
+    <string name="delete">Delete</string>
+    <string name="add_bill">Add Bill</string>
+    <string name="my_bills">My Bills</string>
+    <string name="upload_bill">Upload Bill</string>
+    <string name="bill_name">Bill Name</string>
+    <string name="bill_amount">Bill Amount</string>
+    <string name="paid_on">Paid On</string>
+    <string name="upload_receipt">Upload Receipt</string>
+    <string name="select_date">select date</string>
+    <string name="bill_description">Bill Description</string>
+    <string name="bill_date">Bill Date</string>
+    <string name="enter_bill_name">Enter bill name</string>
+    <string name="enter_bill_amount">Enter bill amount</string>
+    <string name="update_bill">Update Bill</string>
+    <string name="my_photos">My Photos</string>
+    <string name="enter_image_title">Enter Image Title</string>
+    <string name="pdf_viewer">PDF Viewer</string>
+    <string name="download">Download</string>
+    <string name="click_to_download_pdf">Click to download PDF</string>
+    <string name="all_pdfs">All PDFs</string>
+    <string name="stats">Stats</string>
+    <string name="analysis">Analysis</string>
+    <string name="from_date">From Date</string>
+    <string name="select_start_date">Select Start Date</string>
+    <string name="to_date">To Date</string>
+    <string name="select_end_date">Select End Date</string>
+    <string name="analyze">Analyze</string>
+    <string name="total_income">Total Income</string>
+    <string name="total_expense">Total Expense</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="re_enter_password">Re-enter password</string>
+    <string name="enter_new_password">Enter new password</string>
+    <string name="reset">Reset</string>
+    <string name="get_link">Get Link</string>
+    <string name="our_mission_is_to_simplify_the_way_you_organize_and_manage_your_personal_and_financial_data_in_one_place">Our mission is to simplify the way you organize and manage your personal and financial data in one place.</string>
+    <string name="developed_by_alisha_khan_nversion_1_0_nemail_alishakhan8210_example_com">Developed by: Alisha Khan\nVersion: 1.0\nEmail: alishayk28@example.com</string>
+    <string name="pocketvault_is_a_secure_all_in_one_solution_for_managing_important_documents_photos_bills_and_financial_details_store_and_organize_your_receipts_photos_with_descriptions_bills_with_amounts_and_dates_and_track_your_income_and_expenses_easily">PocketVault is a secure, all-in-one solution for managing important documents, photos, bills, and financial details. Store and organize your receipts, photos with descriptions, bills with amounts and dates, and track your income and expenses easily.</string>
+    <string name="userprofile">userProfile</string>
+    <string name="profile">Profile</string>
+    <string name="enter_gender">Enter Gender</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="enter_username">Enter Username</string>
+    <string name="change_picture">Change Picture</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+    <string name="gender">Gender</string>
+    <string name="profile_picture">profile picture</string>
+    <string name="pdf_description">PDF Description</string>
+
+</resources>

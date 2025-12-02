@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignupActivity"
+    android:orientation="vertical"
+    android:gravity="center"
+    >
+
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="70dp"
+        android:contentDescription="@string/logo"
+        android:src="@drawable/logofinal"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/AppName"
+        android:textSize="35sp"
+        android:textStyle="bold"
+        android:textColor="@color/DarkBlue"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/AllinOne"
+        android:textSize="15sp"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/Sign_Up"
+            android:textSize="30sp"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:layout_width="320dp"
+            android:layout_height="50dp"
+            android:id="@+id/signup_username"
+            android:background="@drawable/black_border"
+            android:layout_marginTop="40dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="8dp"
+            android:hint="@string/Username"
+            android:drawableStart="@drawable/baseline_person_24"
+            android:drawablePadding="8dp"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:layout_width="320dp"
+            android:layout_height="50dp"
+            android:id="@+id/signup_email"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/black_border"
+            android:layout_marginTop="20dp"
+            android:padding="8dp"
+            android:hint="@string/Email"
+            android:drawableStart="@drawable/baseline_email_24"
+            android:drawablePadding="8dp"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:layout_width="320dp"
+            android:layout_height="50dp"
+            android:id="@+id/signup_password"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/black_border"
+            android:hint="@string/Password"
+            android:drawableStart="@drawable/baseline_lock_24"
+            android:drawableEnd="@drawable/ic_eye"
+            android:drawablePadding="8dp"
+            android:textColor="@color/black"
+            android:inputType="textPassword"
+            android:layout_marginTop="20dp"/>
+
+
+
+        <Button
+            android:layout_width="320dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/Sign_Up"
+            android:id="@+id/signup_button"
+            android:textSize="25sp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/blue_border"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/LoginRedirectText"
+            android:text="@string/Already"
+            android:layout_gravity="center"
+            android:padding="8dp"
+            android:layout_marginTop="10dp"
+            android:textSize="18sp"
+            android:textColor="@color/black"/>
+
+
+
+    </LinearLayout>
+
+</LinearLayout>
